@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 442" width="1000" height="442" role="img" aria-label="Tech stack. Languages: SQL, Python. Databases: MySQL. Python Libraries: Pandas, NumPy, Matplotlib, Seaborn. Bi &amp; Spreadsheets: Excel, Power BI, Tableau. Tools: Git, GitHub, VS Code, Google Colab. Concepts: Data Cleaning, EDA, Descriptive Statistics.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F2A1D"/><stop offset="1" stop-color="#0B1F16"/></linearGradient>
+  <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D5DBE0"/><stop offset="0.5" stop-color="#A7B0B8"/><stop offset="1" stop-color="#7C858E"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEF1F4"/><stop offset="1" stop-color="#2B3036"/></linearGradient>
+  <linearGradient id="rail" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A949E"/><stop offset="1" stop-color="#2B3036"/></linearGradient>
+  <radialGradient id="rv" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#2B3036"/></radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFF" stop-opacity="0.4"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+  <clipPath id="plates"><rect x="262" y="40" width="150" height="40" rx="3"/><rect x="426" y="40" width="150" height="40" rx="3"/><rect x="262" y="104" width="150" height="40" rx="3"/><rect x="262" y="168" width="150" height="40" rx="3"/><rect x="426" y="168" width="150" height="40" rx="3"/><rect x="590" y="168" width="155.0" height="40" rx="3"/><rect x="759.0" y="168" width="150" height="40" rx="3"/><rect x="262" y="232" width="150" height="40" rx="3"/><rect x="426" y="232" width="150" height="40" rx="3"/><rect x="590" y="232" width="150" height="40" rx="3"/><rect x="262" y="296" width="150" height="40" rx="3"/><rect x="426" y="296" width="150" height="40" rx="3"/><rect x="590" y="296" width="150" height="40" rx="3"/><rect x="754" y="296" width="178.0" height="40" rx="3"/><rect x="262" y="360" width="189.5" height="40" rx="3"/><rect x="465.5" y="360" width="150" height="40" rx="3"/><rect x="629.5" y="360" width="293.0" height="40" rx="3"/></clipPath>
+</defs>
+<rect width="1000" height="442" rx="6" fill="url(#bg)"/>
+<rect x="10" y="10" width="980" height="422" rx="3" fill="none" stroke="#C9A54A" stroke-opacity="0.4"/>
+<text x="44" y="64.5" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="13" letter-spacing="3" fill="#C9A54A">LANGUAGES</text><line x1="44" y1="74.0" x2="234" y2="74.0" stroke="#C9A54A" stroke-opacity="0.3"/><rect x="250" y="57.0" width="706" height="6" rx="2" fill="url(#rail)"/><rect x="246" y="48.0" width="6" height="24" rx="1" fill="#8A949E"/><rect x="950" y="48.0" width="6" height="24" rx="1" fill="#8A949E"/><text x="44" y="128.5" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="13" letter-spacing="3" fill="#C9A54A">DATABASES</text><line x1="44" y1="138.0" x2="234" y2="138.0" stroke="#C9A54A" stroke-opacity="0.3"/><rect x="250" y="121.0" width="706" height="6" rx="2" fill="url(#rail)"/><rect x="246" y="112.0" width="6" height="24" rx="1" fill="#8A949E"/><rect x="950" y="112.0" width="6" height="24" rx="1" fill="#8A949E"/><text x="44" y="192.5" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="13" letter-spacing="3" fill="#C9A54A">PYTHON LIBRARIES</text><line x1="44" y1="202.0" x2="234" y2="202.0" stroke="#C9A54A" stroke-opacity="0.3"/><rect x="250" y="185.0" width="706" height="6" rx="2" fill="url(#rail)"/><rect x="246" y="176.0" width="6" height="24" rx="1" fill="#8A949E"/><rect x="950" y="176.0" width="6" height="24" rx="1" fill="#8A949E"/><text x="44" y="256.5" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="13" letter-spacing="3" fill="#C9A54A">BI &amp; SPREADSHEETS</text><line x1="44" y1="266.0" x2="234" y2="266.0" stroke="#C9A54A" stroke-opacity="0.3"/><rect x="250" y="249.0" width="706" height="6" rx="2" fill="url(#rail)"/><rect x="246" y="240.0" width="6" height="24" rx="1" fill="#8A949E"/><rect x="950" y="240.0" width="6" height="24" rx="1" fill="#8A949E"/><text x="44" y="320.5" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="13" letter-spacing="3" fill="#C9A54A">TOOLS</text><line x1="44" y1="330.0" x2="234" y2="330.0" stroke="#C9A54A" stroke-opacity="0.3"/><rect x="250" y="313.0" width="706" height="6" rx="2" fill="url(#rail)"/><rect x="246" y="304.0" width="6" height="24" rx="1" fill="#8A949E"/><rect x="950" y="304.0" width="6" height="24" rx="1" fill="#8A949E"/><text x="44" y="384.5" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="13" letter-spacing="3" fill="#C9A54A">CONCEPTS</text><line x1="44" y1="394.0" x2="234" y2="394.0" stroke="#C9A54A" stroke-opacity="0.3"/><rect x="250" y="377.0" width="706" height="6" rx="2" fill="url(#rail)"/><rect x="246" y="368.0" width="6" height="24" rx="1" fill="#8A949E"/><rect x="950" y="368.0" width="6" height="24" rx="1" fill="#8A949E"/>
+<g>
+  <rect x="262" y="43" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="262" y="40" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="267" y="45" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="273" cy="60.0" r="2.6" fill="url(#rv)"/><circle cx="401" cy="60.0" r="2.6" fill="url(#rv)"/>
+  <text x="338.0" y="66.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">SQL</text>
+  <text x="337.0" y="65.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">SQL</text>
+</g><g>
+  <rect x="426" y="43" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="426" y="40" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="431" y="45" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="437" cy="60.0" r="2.6" fill="url(#rv)"/><circle cx="565" cy="60.0" r="2.6" fill="url(#rv)"/>
+  <text x="502.0" y="66.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">PYTHON</text>
+  <text x="501.0" y="65.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">PYTHON</text>
+</g><g>
+  <rect x="262" y="107" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="262" y="104" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="267" y="109" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="273" cy="124.0" r="2.6" fill="url(#rv)"/><circle cx="401" cy="124.0" r="2.6" fill="url(#rv)"/>
+  <text x="338.0" y="130.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">MYSQL</text>
+  <text x="337.0" y="129.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">MYSQL</text>
+</g><g>
+  <rect x="262" y="171" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="262" y="168" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="267" y="173" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="273" cy="188.0" r="2.6" fill="url(#rv)"/><circle cx="401" cy="188.0" r="2.6" fill="url(#rv)"/>
+  <text x="338.0" y="194.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">PANDAS</text>
+  <text x="337.0" y="193.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">PANDAS</text>
+</g><g>
+  <rect x="426" y="171" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="426" y="168" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="431" y="173" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="437" cy="188.0" r="2.6" fill="url(#rv)"/><circle cx="565" cy="188.0" r="2.6" fill="url(#rv)"/>
+  <text x="502.0" y="194.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">NUMPY</text>
+  <text x="501.0" y="193.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">NUMPY</text>
+</g><g>
+  <rect x="590" y="171" width="155.0" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="590" y="168" width="155.0" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="595" y="173" width="145.0" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="601" cy="188.0" r="2.6" fill="url(#rv)"/><circle cx="734.0" cy="188.0" r="2.6" fill="url(#rv)"/>
+  <text x="668.5" y="194.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">MATPLOTLIB</text>
+  <text x="667.5" y="193.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">MATPLOTLIB</text>
+</g><g>
+  <rect x="759.0" y="171" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="759.0" y="168" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="764.0" y="173" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="770.0" cy="188.0" r="2.6" fill="url(#rv)"/><circle cx="898.0" cy="188.0" r="2.6" fill="url(#rv)"/>
+  <text x="835.0" y="194.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">SEABORN</text>
+  <text x="834.0" y="193.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">SEABORN</text>
+</g><g>
+  <rect x="262" y="235" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="262" y="232" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="267" y="237" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="273" cy="252.0" r="2.6" fill="url(#rv)"/><circle cx="401" cy="252.0" r="2.6" fill="url(#rv)"/>
+  <text x="338.0" y="258.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">EXCEL</text>
+  <text x="337.0" y="257.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">EXCEL</text>
+</g><g>
+  <rect x="426" y="235" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="426" y="232" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="431" y="237" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="437" cy="252.0" r="2.6" fill="url(#rv)"/><circle cx="565" cy="252.0" r="2.6" fill="url(#rv)"/>
+  <text x="502.0" y="258.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">POWER BI</text>
+  <text x="501.0" y="257.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">POWER BI</text>
+</g><g>
+  <rect x="590" y="235" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="590" y="232" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="595" y="237" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="601" cy="252.0" r="2.6" fill="url(#rv)"/><circle cx="729" cy="252.0" r="2.6" fill="url(#rv)"/>
+  <text x="666.0" y="258.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">TABLEAU</text>
+  <text x="665.0" y="257.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">TABLEAU</text>
+</g><g>
+  <rect x="262" y="299" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="262" y="296" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="267" y="301" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="273" cy="316.0" r="2.6" fill="url(#rv)"/><circle cx="401" cy="316.0" r="2.6" fill="url(#rv)"/>
+  <text x="338.0" y="322.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">GIT</text>
+  <text x="337.0" y="321.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">GIT</text>
+</g><g>
+  <rect x="426" y="299" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="426" y="296" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="431" y="301" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="437" cy="316.0" r="2.6" fill="url(#rv)"/><circle cx="565" cy="316.0" r="2.6" fill="url(#rv)"/>
+  <text x="502.0" y="322.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">GITHUB</text>
+  <text x="501.0" y="321.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">GITHUB</text>
+</g><g>
+  <rect x="590" y="299" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="590" y="296" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="595" y="301" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="601" cy="316.0" r="2.6" fill="url(#rv)"/><circle cx="729" cy="316.0" r="2.6" fill="url(#rv)"/>
+  <text x="666.0" y="322.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">VS CODE</text>
+  <text x="665.0" y="321.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">VS CODE</text>
+</g><g>
+  <rect x="754" y="299" width="178.0" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="754" y="296" width="178.0" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="759" y="301" width="168.0" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="765" cy="316.0" r="2.6" fill="url(#rv)"/><circle cx="921.0" cy="316.0" r="2.6" fill="url(#rv)"/>
+  <text x="844.0" y="322.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">GOOGLE COLAB</text>
+  <text x="843.0" y="321.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">GOOGLE COLAB</text>
+</g><g>
+  <rect x="262" y="363" width="189.5" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="262" y="360" width="189.5" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="267" y="365" width="179.5" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="273" cy="380.0" r="2.6" fill="url(#rv)"/><circle cx="440.5" cy="380.0" r="2.6" fill="url(#rv)"/>
+  <text x="357.75" y="386.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">DATA CLEANING</text>
+  <text x="356.75" y="385.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">DATA CLEANING</text>
+</g><g>
+  <rect x="465.5" y="363" width="150" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="465.5" y="360" width="150" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="470.5" y="365" width="140" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="476.5" cy="380.0" r="2.6" fill="url(#rv)"/><circle cx="604.5" cy="380.0" r="2.6" fill="url(#rv)"/>
+  <text x="541.5" y="386.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">EDA</text>
+  <text x="540.5" y="385.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">EDA</text>
+</g><g>
+  <rect x="629.5" y="363" width="293.0" height="40" rx="3" fill="#000" opacity="0.4"/>
+  <rect x="629.5" y="360" width="293.0" height="40" rx="3" fill="url(#plate)" stroke="url(#edge)" stroke-width="1.5"/>
+  <rect x="634.5" y="365" width="283.0" height="30" rx="2" fill="none" stroke="#14171A" stroke-opacity="0.6"/>
+  <circle cx="640.5" cy="380.0" r="2.6" fill="url(#rv)"/><circle cx="911.5" cy="380.0" r="2.6" fill="url(#rv)"/>
+  <text x="777.0" y="386.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#0E1012">DESCRIPTIVE STATISTICS</text>
+  <text x="776.0" y="385.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="15" letter-spacing="2" fill="#1B1F23">DESCRIPTIVE STATISTICS</text>
+</g>
+<g clip-path="url(#plates)">
+  <rect x="-200" y="0" width="120" height="442" fill="url(#shine)" transform="skewX(-20)">
+    <animate attributeName="x" dur="8s" repeatCount="indefinite" keyTimes="0;0.35;1" values="112;1250;1250"/>
+  </rect>
+</g>
+</svg>

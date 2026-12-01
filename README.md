@@ -16,10 +16,10 @@ I am currently seeking full-time Data Analyst roles and internships.
 **Location:** Proddatur, Andhra Pradesh, India
 
 ### Connect with me
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:tarunsaipr1@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tarun-sai-p/)
-[![Google Builders Hub](https://img.shields.io/badge/Google%20Builders%20Hub-4285F4?style=flat&logo=google&logoColor=white)](https://me.developers.google.com/u/101648292628154690378)
-[![Google Skills](https://img.shields.io/badge/Google%20Skills-34A853?style=flat&logo=google&logoColor=white)](https://www.skills.google/public_profiles/424aeee1-a50c-4b2e-b5af-216e6fdb204d)
+[![Gmail](https://img.shields.io/badge/Gmail-1F5132?style=for-the-badge&logo=gmail&logoColor=C9A54A)](mailto:tarunsaipr1@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F5132?style=for-the-badge&logo=linkedin&logoColor=C9A54A)](https://www.linkedin.com/in/tarun-sai-p/)
+[![Google Builders Hub](https://img.shields.io/badge/Google%20Builders%20Hub-1F5132?style=for-the-badge&logo=google&logoColor=C9A54A)](https://me.developers.google.com/u/101648292628154690378)
+[![Google Skills](https://img.shields.io/badge/Google%20Skills-1F5132?style=for-the-badge&logo=google&logoColor=C9A54A)](https://www.skills.google/public_profiles/424aeee1-a50c-4b2e-b5af-216e6fdb204d)
 
 ---
 
@@ -44,13 +44,19 @@ I am currently seeking full-time Data Analyst roles and internships.
 
 ---
 
+### By the Numbers
+
+<img src="assets/ledger.svg" alt="Portfolio ledger: 8 projects, 4 tools, 390K+ records analysed, 16 key insights." width="100%" />
+
+---
+
 ### Beyond Data
 <img src="assets/beyond.svg" alt="Beyond data: Formula 1 race strategy and the data behind it; narrative-driven AAA games, game design and storytelling; comics and how characters are built; films and TV, from storytelling to box office trends; analysing my own Spotify listening data." width="100%" />
 
 <p align="center">
   <sub><b>Outside of data, you can also find me on</b></sub>&nbsp;
-  <a href="https://steamcommunity.com/profiles/76561199473923156/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
-  <a href="https://open.spotify.com/user/312nykmlcl4xkhip6eeckcwcc5u4"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
+  <a href="https://steamcommunity.com/profiles/76561199473923156/"><img src="https://img.shields.io/badge/Steam-1F5132?style=for-the-badge&logo=steam&logoColor=C9A54A" alt="Steam" /></a>
+  <a href="https://open.spotify.com/user/312nykmlcl4xkhip6eeckcwcc5u4"><img src="https://img.shields.io/badge/Spotify-1F5132?style=for-the-badge&logo=spotify&logoColor=C9A54A" alt="Spotify" /></a>
 </p>
 
 <img src="assets/closing.svg" alt="A green wax seal stamped with the monogram TS, and the motto: Clean data. Clear questions. Insights that hold up." width="100%" />

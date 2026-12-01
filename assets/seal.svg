@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Steel crest with the monogram TS. Tarun Sai, Data Analyst. SQL, Python, Excel, Power BI.">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0F2A1D"/><stop offset="1" stop-color="#0B1F16"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.32" r="0.45">
+    <stop offset="0" stop-color="#1F5132" stop-opacity="0.55"/>
+    <stop offset="1" stop-color="#1F5132" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="steelRim" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#C7CED5"/><stop offset="0.45" stop-color="#8A949E"/>
+    <stop offset="1" stop-color="#2B3036"/>
+  </linearGradient>
+  <linearGradient id="steelFace" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#3A4047"/><stop offset="0.5" stop-color="#2B3036"/>
+    <stop offset="1" stop-color="#1C2024"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#E6CC7A"/><stop offset="1" stop-color="#C9A54A"/>
+  </linearGradient>
+  <radialGradient id="rivet" cx="0.35" cy="0.35" r="0.7">
+    <stop offset="0" stop-color="#C7CED5"/><stop offset="1" stop-color="#2B3036"/>
+  </radialGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.38"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="crestClip"><path d="M425.0,34 L575.0,34 L575.0,107.92 C575.0,171.28 527.0,195.92000000000002 500.0,210 C473.0,195.92000000000002 425.0,171.28 425.0,107.92 Z"/></clipPath>
+  <clipPath id="nameClip">
+    <text x="506.0" y="268" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="40" letter-spacing="12">TARUN SAI</text>
+  </clipPath>
+  <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <rect width="6" height="6" fill="none"/><line x1="0" y1="0" x2="0" y2="6" stroke="#FFFFFF" stroke-opacity="0.025" stroke-width="2"/>
+  </pattern>
+</defs>
+
+<rect width="1000" height="360" fill="url(#bg)"/>
+<rect width="1000" height="360" fill="url(#weave)"/>
+<rect width="1000" height="360" fill="url(#glow)"/>
+
+<!-- frame: thin gold border with corner marks -->
+<rect x="14" y="14" width="972" height="332" fill="none" stroke="#C9A54A" stroke-opacity="0.45" stroke-width="1"/>
+<rect x="20" y="20" width="960" height="320" fill="none" stroke="#C9A54A" stroke-opacity="0.18" stroke-width="1"/>
+<path d="M14,32 L14,14 L32,14" fill="none" stroke="#C9A54A" stroke-width="2"/><path d="M986,32 L986,14 L968,14" fill="none" stroke="#C9A54A" stroke-width="2"/><path d="M14,328 L14,346 L32,346" fill="none" stroke="#C9A54A" stroke-width="2"/><path d="M986,328 L986,346 L968,346" fill="none" stroke="#C9A54A" stroke-width="2"/>
+
+<!-- gold rules extending from the crest -->
+<g stroke="#C9A54A" stroke-opacity="0.8" stroke-width="1.2">
+  <line x1="90" y1="104" x2="397.0" y2="104"/>
+  <line x1="603.0" y1="104" x2="910" y2="104"/>
+</g>
+<g fill="#C9A54A">
+  <path d="M403.0,104 l-6,-5 l-6,5 l6,5 Z"/>
+  <path d="M597.0,104 l6,-5 l6,5 l-6,5 Z"/>
+  <circle cx="90" cy="104" r="2.5"/><circle cx="910" cy="104" r="2.5"/>
+</g>
+
+<!-- crest -->
+<path d="M425.0,34 L575.0,34 L575.0,107.92 C575.0,171.28 527.0,195.92000000000002 500.0,210 C473.0,195.92000000000002 425.0,171.28 425.0,107.92 Z" fill="#000" opacity="0.45" transform="translate(0,6)"/>
+<path d="M425.0,34 L575.0,34 L575.0,107.92 C575.0,171.28 527.0,195.92000000000002 500.0,210 C473.0,195.92000000000002 425.0,171.28 425.0,107.92 Z" fill="url(#steelRim)"/>
+<path d="M437.0,46 L563.0,46 L563.0,109.0 C563.0,163.0 522.68,184.0 500.0,196 C477.32,184.0 437.0,163.0 437.0,109.0 Z" fill="url(#steelFace)" stroke="#15181B" stroke-width="1.5"/>
+<path d="M437.0,46 L563.0,46 L563.0,109.0 C563.0,163.0 522.68,184.0 500.0,196 C477.32,184.0 437.0,163.0 437.0,109.0 Z" fill="none" stroke="#C9A54A" stroke-opacity="0.7" stroke-width="1" transform="translate(500.0,132) scale(0.9) translate(-500.0,-132)"/>
+<circle cx="431.0" cy="40.0" r="2.6" fill="url(#rivet)"/><circle cx="454.0" cy="40.0" r="2.6" fill="url(#rivet)"/><circle cx="477.0" cy="40.0" r="2.6" fill="url(#rivet)"/><circle cx="500.0" cy="40.0" r="2.6" fill="url(#rivet)"/><circle cx="523.0" cy="40.0" r="2.6" fill="url(#rivet)"/><circle cx="546.0" cy="40.0" r="2.6" fill="url(#rivet)"/><circle cx="569.0" cy="40.0" r="2.6" fill="url(#rivet)"/><circle cx="431.0" cy="62.6" r="2.6" fill="url(#rivet)"/><circle cx="569.0" cy="62.6" r="2.6" fill="url(#rivet)"/><circle cx="431.0" cy="85.3" r="2.6" fill="url(#rivet)"/><circle cx="569.0" cy="85.3" r="2.6" fill="url(#rivet)"/><circle cx="431.0" cy="107.9" r="2.6" fill="url(#rivet)"/><circle cx="569.0" cy="107.9" r="2.6" fill="url(#rivet)"/>
+
+<!-- engraved monogram: dark cut, then gold fill offset up-left -->
+<text x="501.0" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="70" font-weight="bold" letter-spacing="2" fill="#0E1012">TS</text>
+<text x="500.0" y="148" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="70" font-weight="bold" letter-spacing="2" fill="url(#gold)">TS</text>
+<line x1="466.0" y1="168" x2="534.0" y2="168" stroke="#C9A54A" stroke-opacity="0.8" stroke-width="1"/>
+
+<!-- light sweep across the crest -->
+<g clip-path="url(#crestClip)">
+  <rect x="350.0" y="24" width="70" height="196" fill="url(#shine)" transform="skewX(-18)">
+    <animate attributeName="x" dur="7s" repeatCount="indefinite" keyTimes="0;0.2286;1" values="310.0;690.0;690.0"/>
+  </rect>
+</g>
+
+<!-- name, engraved -->
+<text x="507.0" y="270" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="40" letter-spacing="12" fill="#06120C">TARUN SAI</text>
+<text x="506.0" y="268" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="40" letter-spacing="12" fill="#C7CED5">TARUN SAI</text>
+<g clip-path="url(#nameClip)">
+  <rect x="0" y="228" width="90" height="50" fill="url(#shine)">
+    <animate attributeName="x" dur="7s" repeatCount="indefinite" keyTimes="0;0.18;0.4;1" values="200;200;800;800"/>
+  </rect>
+</g>
+
+<g font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" text-anchor="middle">
+  <text x="504.0" y="302" font-size="16" letter-spacing="8" fill="#C9A54A">DATA ANALYST</text>
+  <text x="502.0" y="332" font-size="13" letter-spacing="4" fill="#8A949E">SQL  ·  PYTHON  ·  EXCEL  ·  POWER BI</text>
+</g>
+<g stroke="#C9A54A" stroke-opacity="0.6" stroke-width="1">
+  <line x1="310.0" y1="297" x2="390.0" y2="297"/>
+  <line x1="610.0" y1="297" x2="690.0" y2="297"/>
+</g>
+</svg>

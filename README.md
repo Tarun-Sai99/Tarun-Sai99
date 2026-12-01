@@ -1,3 +1,5 @@
+<img src="assets/seal.svg" alt="Steel crest with the monogram TS. Tarun Sai, Data Analyst. SQL, Python, Excel, Power BI." width="100%" />
+
 <p align="center">
   <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-E07A5F?style=for-the-badge" alt="Projects" /></a>
   <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-3D405B?style=for-the-badge" alt="Tech Stack" /></a>
@@ -23,11 +25,15 @@ I am currently seeking full-time Data Analyst roles and internships.
 
 ### Featured Projects
 
-<img src="assets/notebook.svg" alt="Colab notebook loading my projects: Marvel vs DC comic character analysis (MySQL), where the top 1% of Marvel characters get 42% of appearances; and F1 performance analysis (MySQL), where pole sitters won 55% of hybrid-era races." width="100%" />
-
 <p align="center">
-  <a href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis"><img src="https://img.shields.io/badge/Open-Marvel%20vs%20DC%20Analysis-EF4444?style=for-the-badge&logo=github&logoColor=white" alt="Open Marvel vs DC Analysis" /></a>
-  <a href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql"><img src="https://img.shields.io/badge/Open-F1%20Performance%20Analysis-EF4444?style=for-the-badge&logo=github&logoColor=white" alt="Open F1 Performance Analysis" /></a>
+  <a href="https://github.com/Tarun-Sai99/Music_Trends_Analysis_using_python"><img src="assets/schematics/music.svg" alt="Music Trends (Python): Median song length peaked at 4.1 min in 1989 and fell to 3.2 min by 2020; Explicit tracks surged after 2015, reaching over half of all 2020 releases" width="49%" /></a>
+  <a href="https://github.com/Tarun-Sai99/Movie-Industry-Analysis-PowerBI"><img src="assets/schematics/movies.svg" alt="Movie Industry (Power Bi): Horror (~205%) and Animation (~193%) return the most per film, not big-grossing Action; $10M–$40M films have the weakest median ROI (~53%): the mid-budget trap" width="49%" /></a>
+  <a href="https://github.com/Tarun-Sai99/nasa-mission-analysis-using-python"><img src="assets/schematics/nasa.svg" alt="Space Missions (Python): Launch success rose from 31% in the 1950s to 91–94% in every decade since the 1970s; SpaceX went from 40% success after 5 launches to 88% after 50" width="49%" /></a>
+  <a href="https://github.com/Tarun-Sai99/Automotive-Analysis-PowerBI"><img src="assets/schematics/automotive.svg" alt="Automotive Market (Power Bi): Model year drives price more than mileage: 2014–16 cars average ~47K vs ~12.5K for 2006–10; Median price 9,500 vs average 15,702: a small luxury segment skews the market" width="49%" /></a>
+  <a href="https://github.com/Tarun-Sai99/historical-events-excel-analysis"><img src="assets/schematics/history.svg" alt="Historical Events (Excel): 55% of recorded events are from after 1945, and 84% from the last three centuries; 95% of Sub-Saharan African events come after 1945, over half about independence" width="49%" /></a>
+  <a href="https://github.com/Tarun-Sai99/video-game-sales-analysis"><img src="assets/schematics/games.svg" alt="Video Game Sales (Excel): The market peaked in 2008 at 538M units; the 2000s hold about half of all sales; Role-Playing is Japan's #1 genre (19% of sales) against about 5% everywhere else" width="49%" /></a>
+  <a href="https://github.com/Tarun-Sai99/marvel-dc-sql-analysis"><img src="assets/schematics/marvel-dc.svg" alt="Marvel vs DC (Mysql): The top 1% of Marvel characters get 42% of all appearances; Women's share of new characters doubled after the 1940s, then stalled near 30%" width="49%" /></a>
+  <a href="https://github.com/Tarun-Sai99/f1-performance-analysis-mysql"><img src="assets/schematics/f1.svg" alt="F1 Performance (Mysql): Pole sitters won 55% of hybrid-era races, up from 36% in 1980–1999; Mechanical retirements fell from 39% of starters in the 1950s to 5.6% in the 2020s" width="49%" /></a>
 </p>
 
 ---

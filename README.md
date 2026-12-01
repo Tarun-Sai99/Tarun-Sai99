@@ -9,7 +9,7 @@
 
 <img src="assets/headings/about.svg" alt="About" width="100%" />
 
-<img src="assets/intro.svg" alt="Data Analyst: SQL, Python, Excel, Power BI, data cleaning, exploratory data analysis. I am a Computer Science and Engineering graduate (B.Tech, Data Science specialization) from Mohan Babu University, Tirupati. I focus on cleaning raw datasets, analyzing them with SQL, Python, Excel and Power BI, and presenting the findings clearly. Currently seeking full-time Data Analyst roles and internships. Location: Proddatur, Andhra Pradesh, India." width="100%" />
+<img src="assets/intro.svg" alt="I am a Computer Science and Engineering graduate (B.Tech, Data Science specialization) from Mohan Babu University, Tirupati. I focus on cleaning raw datasets, analyzing them with SQL, Python, Excel and Power BI, and presenting the findings clearly. Currently seeking full-time Data Analyst roles and internships. Location: Proddatur, Andhra Pradesh, India." width="100%" />
 
 <img src="assets/headings/connect.svg" alt="Connect with me" width="100%" />
 

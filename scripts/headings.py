@@ -59,19 +59,17 @@ def heading(path, label):
 
 def intro(path):
     LH = 30
-    top = 96
+    top = 62
     H = top + LH * len(INTRO_LINES) + 120
     para = "".join(
         f'<text x="{W / 2}" y="{top + i * LH}" text-anchor="middle" font-family="{SERIF}" font-size="21" fill="{TEXT}">{escape(t)}</text>'
         for i, t in enumerate(INTRO_LINES))
     y2 = top + LH * len(INTRO_LINES) + 22
-    aria = f"{INTRO_TAGLINE}. {' '.join(INTRO_LINES)} {INTRO_SEEKING} Location: {INTRO_LOCATION}."
+    aria = f"{' '.join(INTRO_LINES)} {INTRO_SEEKING} Location: {INTRO_LOCATION}."
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{escape(aria)}">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{GREEN}"/><stop offset="1" stop-color="{GREEN_DARK}"/></linearGradient></defs>
 <rect width="{W}" height="{H}" rx="6" fill="url(#bg)"/>
 <rect x="10" y="10" width="{W - 20}" height="{H - 20}" rx="3" fill="none" stroke="{GOLD}" stroke-opacity="0.45"/>
-<text x="{W / 2 + 1}" y="50" text-anchor="middle" font-family="{SERIF}" font-size="14" letter-spacing="3" fill="{GOLD}">{escape(INTRO_TAGLINE)}</text>
-<line x1="{W / 2 - 60}" y1="66" x2="{W / 2 + 60}" y2="66" stroke="{GOLD}" stroke-opacity="0.6"/>
 {para}
 <text x="{W / 2}" y="{y2 + 16}" text-anchor="middle" font-family="{SERIF}" font-size="21" font-style="italic" fill="{GOLD_LIGHT}">{escape(INTRO_SEEKING)}</text>
 <text x="{W / 2 + 1}" y="{y2 + 58}" text-anchor="middle" font-family="{SERIF}" font-size="14" letter-spacing="3" fill="{STEEL}">LOCATION  ·  <tspan fill="{STEEL_LIGHT}">{escape(INTRO_LOCATION.upper())}</tspan></text>

@@ -1,9 +1,6 @@
-<img src="assets/theatre.svg" alt="Cinema screen rolling credits: Tarun Sai, Data Analyst. SQL, Python, Excel, Power BI. Open to full-time roles and internships." width="100%" />
-
 <p align="center">
   <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-E07A5F?style=for-the-badge" alt="Projects" /></a>
   <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-3D405B?style=for-the-badge" alt="Tech Stack" /></a>
-  <a href="#github-stats"><img src="https://img.shields.io/badge/GitHub%20Stats-81B29A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Stats" /></a>
   <a href="#beyond-data"><img src="https://img.shields.io/badge/Beyond%20Data-A0674B?style=for-the-badge" alt="Beyond Data" /></a>
 </p>
 
@@ -71,18 +68,6 @@ I am currently seeking full-time Data Analyst roles and internships.
 
 ---
 
-### Currently Exploring
-
-<img src="assets/exploring.svg" alt="Currently exploring: Power BI for interactive dashboards and advanced visualizations, and Python for deeper statistical analysis with Pandas and NumPy" width="100%" />
-
----
-
-### GitHub Stats
-
-<img src="https://raw.githubusercontent.com/Tarun-Sai99/Tarun-Sai99/output/dashboard.svg" alt="Power BI style report of my GitHub activity: contributions, active days, streaks, public repositories and contributions by month. Refreshed every 6 hours." width="100%" />
-
----
-
 ### Beyond Data
 <img src="assets/excel.svg" alt="Spreadsheet of my interests: Formula 1 race strategy and data, narrative-driven AAA games, comics, films and TV, and analysing my own Spotify listening data." width="100%" />
 
@@ -91,16 +76,6 @@ I am currently seeking full-time Data Analyst roles and internships.
   <a href="https://steamcommunity.com/profiles/76561199473923156/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
   <a href="https://open.spotify.com/user/312nykmlcl4xkhip6eeckcwcc5u4"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
 </p>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tarun-Sai99/Tarun-Sai99/output/f1-contrib-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tarun-Sai99/Tarun-Sai99/output/f1-contrib-light.svg" />
-  <img alt="F1 car lapping my contribution graph, with DRS on every green square" src="https://raw.githubusercontent.com/Tarun-Sai99/Tarun-Sai99/output/f1-contrib-dark.svg" width="100%" />
-</picture>
-
-<img src="assets/outro.svg" alt="mysql> COMMIT; Query OK, 1 visit recorded. Thanks for watching. Post-credits scene: next project loading." width="100%" />
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Tarun-Sai99&label=Profile%20views&color=ef4444&style=flat" alt="Profile views" />

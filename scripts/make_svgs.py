@@ -452,8 +452,5 @@ if __name__ == "__main__":
     out = sys.argv[1]
     os.makedirs(out, exist_ok=True)
     hero(os.path.join(out, "hero.svg"))
-    exploring(os.path.join(out, "exploring.svg"))
-    theatre(os.path.join(out, "theatre.svg"))
-    outro(os.path.join(out, "outro.svg"))
     notebook(os.path.join(out, "notebook.svg"), PROJECTS)
     excel(os.path.join(out, "excel.svg"), INTERESTS)

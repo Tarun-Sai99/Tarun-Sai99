@@ -40,37 +40,7 @@ I am currently seeking full-time Data Analyst roles and internships.
 
 ### Tech Stack
 
-<details>
-<summary><b>Show all tools</b></summary>
-<br>
-
-**Languages**
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-**Databases**
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-**Python Libraries**
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat&logo=python&logoColor=white)
-
-**BI and Spreadsheets**
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
-
-</details>
-
-**Concepts:** Data Cleaning · Exploratory Data Analysis · Descriptive Statistics
+<img src="assets/armory.svg" alt="Tech stack. Languages: SQL, Python. Databases: MySQL. Python libraries: Pandas, NumPy, Matplotlib, Seaborn. BI and spreadsheets: Excel, Power BI, Tableau. Tools: Git, GitHub, VS Code, Google Colab. Concepts: Data Cleaning, EDA, Descriptive Statistics." width="100%" />
 
 ---
 

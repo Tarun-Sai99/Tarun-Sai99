@@ -15,7 +15,7 @@ STEEL_LIGHT = "#C7CED5"
 TEXT = "#DCE2E7"
 GOLD = "#C9A54A"
 GOLD_LIGHT = "#E6CC7A"
-SERIF = "Georgia, 'Times New Roman', 'Liberation Serif', serif"
+SERIF = "'Times New Roman', Times, 'Liberation Serif', serif"
 SANS = "'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif"
 
 # (title, description lines, glyph)

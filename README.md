@@ -63,7 +63,3 @@ I am currently seeking full-time Data Analyst roles and internships.
 </p>
 
 <img src="assets/closing.svg" alt="A green wax seal stamped with the monogram TS, and the motto: Clean data. Clear questions. Insights that hold up." width="100%" />
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tarun-Sai99&label=Profile%20views&color=1F5132&style=flat" alt="Profile views" />
-</p>

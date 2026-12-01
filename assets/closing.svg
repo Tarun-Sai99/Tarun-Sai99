@@ -23,12 +23,12 @@
       <circle r="40" fill="url(#press)"/>
       <circle r="40" fill="none" stroke="#0B1F14" stroke-width="2"/>
       <circle r="36" fill="none" stroke="#4C9A69" stroke-opacity="0.6" stroke-width="1"/>
-      <text x="1.5" y="15" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="38" font-weight="bold" fill="#0B1F14">TS</text>
-      <text x="0" y="13" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="38" font-weight="bold" fill="#5FAE7C" fill-opacity="0.85">TS</text>
+      <text x="1.5" y="15" text-anchor="middle" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="38" font-weight="bold" fill="#0B1F14">TS</text>
+      <text x="0" y="13" text-anchor="middle" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="38" font-weight="bold" fill="#5FAE7C" fill-opacity="0.85">TS</text>
     </g>
   </g>
 </g>
 
-<text x="500.0" y="190" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Liberation Serif', serif" font-size="19" font-style="italic" fill="#C7CED5">Clean data. Clear questions. Insights that hold up.
+<text x="500.0" y="190" text-anchor="middle" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="19" font-style="italic" fill="#C7CED5">Clean data. Clear questions. Insights that hold up.
 </text>
 </svg>

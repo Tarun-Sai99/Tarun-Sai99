@@ -75,8 +75,7 @@ def card(path, no, title, tool, spec, a, b):
         rows = "".join(
             f'<text x="78" y="{y + 5 + i * 19}" font-family="{SANS}" font-size="14" fill="{TEXT}">{t(s)}</text>'
             for i, s in enumerate(lines))
-        return f'''<g opacity="0">
-  <animate attributeName="opacity" from="0" to="1" begin="{delay}s" dur="0.6s" fill="freeze"/>
+        return f'''<g>
   <circle cx="{cx}" cy="{y}" r="11" fill="none" stroke="{GOLD}" stroke-width="1.3"/>
   <text x="{cx}" y="{y + 4.5}" text-anchor="middle" font-family="{SERIF}" font-size="13" font-weight="bold" fill="{GOLD_LIGHT}">{letter}</text>
   <line x1="{cx + 11}" y1="{y}" x2="72" y2="{y}" stroke="{GOLD}" stroke-width="1" stroke-dasharray="2 2"/>

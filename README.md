@@ -1,9 +1,9 @@
 <img src="assets/seal.svg" alt="Steel crest with the monogram TS. Tarun Sai, Data Analyst. SQL, Python, Excel, Power BI." width="100%" />
 
 <p align="center">
-  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-E07A5F?style=for-the-badge" alt="Projects" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-3D405B?style=for-the-badge" alt="Tech Stack" /></a>
-  <a href="#beyond-data"><img src="https://img.shields.io/badge/Beyond%20Data-A0674B?style=for-the-badge" alt="Beyond Data" /></a>
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-1F5132?style=for-the-badge" alt="Projects" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-1F5132?style=for-the-badge" alt="Tech Stack" /></a>
+  <a href="#beyond-data"><img src="https://img.shields.io/badge/Beyond%20Data-1F5132?style=for-the-badge" alt="Beyond Data" /></a>
 </p>
 
 ## Tarun Sai
@@ -45,7 +45,7 @@ I am currently seeking full-time Data Analyst roles and internships.
 ---
 
 ### Beyond Data
-<img src="assets/excel.svg" alt="Spreadsheet of my interests: Formula 1 race strategy and data, narrative-driven AAA games, comics, films and TV, and analysing my own Spotify listening data." width="100%" />
+<img src="assets/beyond.svg" alt="Beyond data: Formula 1 race strategy and the data behind it; narrative-driven AAA games, game design and storytelling; comics and how characters are built; films and TV, from storytelling to box office trends; analysing my own Spotify listening data." width="100%" />
 
 <p align="center">
   <sub><b>Outside of data, you can also find me on</b></sub>&nbsp;
@@ -53,6 +53,8 @@ I am currently seeking full-time Data Analyst roles and internships.
   <a href="https://open.spotify.com/user/312nykmlcl4xkhip6eeckcwcc5u4"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify" /></a>
 </p>
 
+<img src="assets/closing.svg" alt="A green wax seal stamped with the monogram TS, and the motto: Clean data. Clear questions. Insights that hold up." width="100%" />
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tarun-Sai99&label=Profile%20views&color=ef4444&style=flat" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Tarun-Sai99&label=Profile%20views&color=1F5132&style=flat" alt="Profile views" />
 </p>

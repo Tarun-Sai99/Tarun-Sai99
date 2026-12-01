@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 64" width="1000" height="64" role="img" aria-label="By The Numbers">
+<g stroke="#C9A54A" stroke-opacity="0.6">
+  <line x1="40" y1="34" x2="311.0" y2="34"/><line x1="689.0" y1="34" x2="960" y2="34"/>
+</g>
+<g fill="#C9A54A">
+  <path d="M313.0,34 l-6,-5 l-6,5 l6,5 Z"/><path d="M687.0,34 l6,-5 l6,5 l-6,5 Z"/>
+  <circle cx="40" cy="34" r="2.5"/><circle cx="960" cy="34" r="2.5"/>
+</g>
+<text x="503.0" y="43" text-anchor="middle" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="26" letter-spacing="6" fill="#06120C">BY THE NUMBERS</text>
+<text x="503.0" y="42" text-anchor="middle" font-family="'Times New Roman', Times, 'Liberation Serif', serif" font-size="26" letter-spacing="6" fill="#E6CC7A">BY THE NUMBERS</text>
+</svg>

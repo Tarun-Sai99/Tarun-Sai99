@@ -16,7 +16,7 @@ STEEL = "#8A949E"
 STEEL_LIGHT = "#C7CED5"
 GOLD = "#C9A54A"
 GOLD_LIGHT = "#E6CC7A"
-SERIF = "Georgia, 'Times New Roman', 'Liberation Serif', serif"
+SERIF = "'Times New Roman', Times, 'Liberation Serif', serif"
 
 STATS = [
     ("8", "PROJECTS"),

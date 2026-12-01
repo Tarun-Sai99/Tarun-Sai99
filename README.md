@@ -1,9 +1,10 @@
 <img src="assets/seal.svg" alt="Steel crest with the monogram TS. Tarun Sai, Data Analyst. SQL, Python, Excel, Power BI." width="100%" />
 
 <p align="center">
-  <a href="#featured-projects"><img src="https://img.shields.io/badge/Projects-1F5132?style=for-the-badge" alt="Projects" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech%20Stack-1F5132?style=for-the-badge" alt="Tech Stack" /></a>
-  <a href="#beyond-data"><img src="https://img.shields.io/badge/Beyond%20Data-1F5132?style=for-the-badge" alt="Beyond Data" /></a>
+  <a href="#featured-projects"><img src="assets/buttons/projects.svg" alt="Projects" height="38" /></a>
+  <a href="#tech-stack"><img src="assets/buttons/tech-stack.svg" alt="Tech Stack" height="38" /></a>
+  <a href="#by-the-numbers"><img src="assets/buttons/numbers.svg" alt="By the Numbers" height="38" /></a>
+  <a href="#beyond-data"><img src="assets/buttons/beyond-data.svg" alt="Beyond Data" height="38" /></a>
 </p>
 
 ## Tarun Sai
@@ -16,10 +17,12 @@ I am currently seeking full-time Data Analyst roles and internships.
 **Location:** Proddatur, Andhra Pradesh, India
 
 ### Connect with me
-[![Gmail](https://img.shields.io/badge/Gmail-1F5132?style=for-the-badge&logo=gmail&logoColor=C9A54A)](mailto:tarunsaipr1@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F5132?style=for-the-badge&logo=linkedin&logoColor=C9A54A)](https://www.linkedin.com/in/tarun-sai-p/)
-[![Google Builders Hub](https://img.shields.io/badge/Google%20Builders%20Hub-1F5132?style=for-the-badge&logo=google&logoColor=C9A54A)](https://me.developers.google.com/u/101648292628154690378)
-[![Google Skills](https://img.shields.io/badge/Google%20Skills-1F5132?style=for-the-badge&logo=google&logoColor=C9A54A)](https://www.skills.google/public_profiles/424aeee1-a50c-4b2e-b5af-216e6fdb204d)
+<p>
+  <a href="mailto:tarunsaipr1@gmail.com"><img src="assets/buttons/gmail.svg" alt="Gmail" height="38" /></a>
+  <a href="https://www.linkedin.com/in/tarun-sai-p/"><img src="assets/buttons/linkedin.svg" alt="LinkedIn" height="38" /></a>
+  <a href="https://me.developers.google.com/u/101648292628154690378"><img src="assets/buttons/builders-hub.svg" alt="Google Builders Hub" height="38" /></a>
+  <a href="https://www.skills.google/public_profiles/424aeee1-a50c-4b2e-b5af-216e6fdb204d"><img src="assets/buttons/google-skills.svg" alt="Google Skills" height="38" /></a>
+</p>
 
 ---
 
@@ -53,10 +56,10 @@ I am currently seeking full-time Data Analyst roles and internships.
 ### Beyond Data
 <img src="assets/beyond.svg" alt="Beyond data: Formula 1 race strategy and the data behind it; narrative-driven AAA games, game design and storytelling; comics and how characters are built; films and TV, from storytelling to box office trends; analysing my own Spotify listening data." width="100%" />
 
+<p align="center"><sub><b>Outside of data, you can also find me on</b></sub></p>
 <p align="center">
-  <sub><b>Outside of data, you can also find me on</b></sub>&nbsp;
-  <a href="https://steamcommunity.com/profiles/76561199473923156/"><img src="https://img.shields.io/badge/Steam-1F5132?style=for-the-badge&logo=steam&logoColor=C9A54A" alt="Steam" /></a>
-  <a href="https://open.spotify.com/user/312nykmlcl4xkhip6eeckcwcc5u4"><img src="https://img.shields.io/badge/Spotify-1F5132?style=for-the-badge&logo=spotify&logoColor=C9A54A" alt="Spotify" /></a>
+  <a href="https://steamcommunity.com/profiles/76561199473923156/"><img src="assets/buttons/steam.svg" alt="Steam" height="38" /></a>
+  <a href="https://open.spotify.com/user/312nykmlcl4xkhip6eeckcwcc5u4"><img src="assets/buttons/spotify.svg" alt="Spotify" height="38" /></a>
 </p>
 
 <img src="assets/closing.svg" alt="A green wax seal stamped with the monogram TS, and the motto: Clean data. Clear questions. Insights that hold up." width="100%" />

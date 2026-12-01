@@ -18,6 +18,8 @@ GOLD_LIGHT = "#E6CC7A"
 SERIF = "Georgia, 'Times New Roman', 'Liberation Serif', serif"
 SANS = "'Segoe UI', Helvetica, Arial, 'Liberation Sans', sans-serif"
 
+NICE = {"POWER BI": "Power BI", "MYSQL": "MySQL"}
+
 W, H = 490, 260
 
 # (slug, title, tool, spec, repo, insight A lines, insight B lines)
@@ -81,7 +83,7 @@ def card(path, no, title, tool, spec, a, b):
   {rows}
 </g>'''
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{t(title)} ({t(tool.title())}). {t(spec)}. {t(' '.join(a))}. {t(' '.join(b))}.">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="{t(title)} ({t(NICE.get(tool, tool.title()))}). {t(spec)}. {t(' '.join(a))}. {t(' '.join(b))}.">
 <defs>
   <linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#262B30"/><stop offset="1" stop-color="#191C20"/></linearGradient>
   <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{STEEL_LIGHT}"/><stop offset="0.5" stop-color="{STEEL}"/><stop offset="1" stop-color="{GUNMETAL}"/></linearGradient>
